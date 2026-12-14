@@ -22,7 +22,7 @@
 #include <ComCtrls.hpp>
 #include <inifiles.hpp>	//JA7UDE 0428
 #include <Grids.hpp>
-#include <values.h>
+#include <limits.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <math.h>

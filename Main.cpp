@@ -3064,7 +3064,7 @@ void __fastcall TMmsstv::DrawWater(int sw)
 	tp->CopyRect(rc, tp, src);
 
 	int d;
-	int mx = -MAXINT;
+	int mx = -INT_MAX;
 	int mi = 0;
 	int micnt = 0;
 	double k1 = 128.0/double(m_WaterMax - m_WaterMin);

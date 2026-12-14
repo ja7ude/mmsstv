@@ -244,8 +244,8 @@ void __fastcall TClockAdjDlg::TimerTimer(TObject *Sender)
 
 	TCanvas *tp = pBitmap->Canvas;
 
-	int mx = -MAXINT;
-	int mi = MAXINT;
+	int mx = -INT_MAX;
+	int mi = INT_MAX;
 	int x, xx, d;
 	double k1 = 16384.0/double(m_agcMax - m_agcMin);
 	double k2;
