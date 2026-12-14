@@ -44,7 +44,7 @@
 /*
 1.12 JASTAコンテスト　重複チェックの修正
 */
-#define VERBETA "A"
+#define VERBETA "B"              //ja7ude December 14, 2026
 #define	VERID	"Ver 1.14"       //ja7ude November 27, 2025
 #define	VERTTL2	"MMSSTV "VERID VERBETA
 #define	VERTTL  VERTTL2" (C) JE3HHT 2001-2025."   //ja7ude November 27, 2025
